@@ -128,22 +128,16 @@ export const servicesData: ServiceItem[] = [
     subtitle: "YOUR BEAT → FINISHED RECORD",
     whatItOffers: "REC + MIX + MASTER",
     shortDescription: "Bring your beat. In-booth vocal direction, tracking, pitch tuning, hybrid mixing, and final master.",
-    price: "2,000 EGP",
-    oldPrice: "4,000",
-    priceNote: "SAVE 2,000 EGP (WAS 4,000 EGP)",
+    price: "4,000 EGP",
     badge: "POPULAR SINGLE DEAL",
     pricingByCurrency: {
       EGP: {
-        price: "2,000 EGP",
-        equivalent: "~40 USD",
-        oldPrice: "4,000 EGP",
-        priceNote: "SAVE 2,000 EGP (WAS 4,000 EGP)",
+        price: "4,000 EGP",
+        equivalent: "~80 USD",
       },
       USD: {
-        price: "40 USD",
-        equivalent: "~2,000 EGP",
-        oldPrice: "80 USD",
-        priceNote: "SAVE 40 USD (WAS 80 USD)",
+        price: "80 USD",
+        equivalent: "~4,000 EGP",
       },
     },
     includes: [
@@ -164,9 +158,9 @@ export const servicesData: ServiceItem[] = [
       "Includes vocal direction to ensure the best possible performance.",
     ],
     whatsappMessage:
-      "Hey GR8NIK Studios, I want to book the Rec + Mix + Master package (2,000 EGP / 40 USD instead of 4,000 EGP / 80 USD). I have my beat and lyrics ready.",
+    "Hey GR8NIK Studios, I want to book the Rec + Mix + Master package (4,000 EGP / 80 USD). I have my beat and lyrics ready.",
     whatsappMessageUsd:
-      "Hey GR8NIK Studios, I want to book the Rec + Mix + Master package ($40 USD instead of $80 USD). I have my beat and lyrics ready.",
+    "Hey GR8NIK Studios, I want to book the Rec + Mix + Master package ($80 USD). I have my beat and lyrics ready.",
     ctaText: "BOOK REC + MIX + MASTER",
   },
   {
@@ -177,23 +171,17 @@ export const servicesData: ServiceItem[] = [
     subtitle: "THE COMPLETE RECORD PACKAGE",
     whatItOffers: "BEAT + REC + MIX + MASTER",
     shortDescription: "Custom beat crafted from scratch, vocal coaching, recording, full mixing, and commercial master.",
-    price: "3,000 EGP",
-    oldPrice: "6,000",
-    priceNote: "SAVE 3,000 EGP (50% OFF)",
+    price: "6,000 EGP",
     badge: "★ ALL-IN-ONE RECORD PACKAGE ★",
     isFeatured: true,
     pricingByCurrency: {
       EGP: {
-        price: "3,000 EGP",
-        equivalent: "~60 USD",
-        oldPrice: "6,000 EGP",
-        priceNote: "SAVE 3,000 EGP (50% OFF)",
+        price: "6,000 EGP",
+        equivalent: "~120 USD",
       },
       USD: {
-        price: "60 USD",
-        equivalent: "~3,000 EGP",
-        oldPrice: "120 USD",
-        priceNote: "SAVE 60 USD (WAS 120 USD — 50% OFF)",
+        price: "120 USD",
+        equivalent: "~6,000 EGP",
       },
     },
     includes: [
@@ -212,12 +200,12 @@ export const servicesData: ServiceItem[] = [
     weHandle: "Custom Beat → Recording → Mix → Master → Final Release.",
     notes: [
       "Instead of booking production, studio time, and mixing separately, everything is handled under one complete project.",
-      "Our most complete single-track package at half the standard separate rate.",
+      "Our most complete single-track package from custom beat to release-ready master.",
     ],
     whatsappMessage:
-      "Hey GR8NIK Studios, I want to book the complete Beat + Rec + Mix + Master package (3,000 EGP / 60 USD instead of 6,000 EGP / 120 USD). I'm ready to build my record from scratch.",
+    "Hey GR8NIK Studios, I want to book the complete Beat + Rec + Mix + Master package (6,000 EGP / 120 USD). I'm ready to build my record from scratch.",
     whatsappMessageUsd:
-      "Hey GR8NIK Studios, I want to book the complete Beat + Rec + Mix + Master package ($60 USD instead of $120 USD). I'm ready to build my record from scratch.",
+    "Hey GR8NIK Studios, I want to book the complete Beat + Rec + Mix + Master package ($120 USD). I'm ready to build my record from scratch.",
     ctaText: "BOOK FULL RECORD PACKAGE",
   },
 ];
@@ -249,8 +237,8 @@ export const comparisonTable: ComparisonRow[] = [
   },
   {
     service: "Rec + Mix + Master",
-    price: "2,000 EGP (was 4,000)",
-    priceUsd: "40 USD (was 80) [~2,000 EGP]",
+    price: "4,000 EGP (~80 USD)",
+    priceUsd: "80 USD (~4,000 EGP)",
     recording: "✓",
     vocalDirection: "✓",
     beat: "YOUR BEAT",
@@ -262,8 +250,8 @@ export const comparisonTable: ComparisonRow[] = [
   },
   {
     service: "Beat + Rec + Mix + Master",
-    price: "3,000 EGP (was 6,000)",
-    priceUsd: "60 USD (was 120) [~3,000 EGP]",
+    price: "6,000 EGP (~120 USD)",
+    priceUsd: "120 USD (~6,000 EGP)",
     recording: "✓",
     vocalDirection: "✓",
     beat: "CUSTOM BEAT",
@@ -299,8 +287,8 @@ export const decisionCards: DecisionCard[] = [
   {
     situation: "I HAVE THE BEAT AND NEED TO RECORD & FINISH.",
     recommendation: "Rec + Mix + Master",
-    price: "2,000 EGP (was 4,000)",
-    priceUsd: "40 USD (was 80) [~2,000 EGP]",
+    price: "4,000 EGP (~80 USD)",
+    priceUsd: "80 USD (~4,000 EGP)",
     detail:
       "You bring the beat. We handle in-booth vocal direction, tracking, editing, hybrid mixing, mastering & 1 free revision.",
     linkId: "rec-mix-master",
@@ -309,8 +297,8 @@ export const decisionCards: DecisionCard[] = [
   {
     situation: "I WANT A COMPLETE TRACK BUILT FROM ZERO.",
     recommendation: "Beat + Rec + Mix + Master",
-    price: "3,000 EGP (was 6,000)",
-    priceUsd: "60 USD (was 120) [~3,000 EGP]",
+    price: "6,000 EGP (~120 USD)",
+    priceUsd: "120 USD (~6,000 EGP)",
     detail:
       "All-in-one complete production: custom beat, vocal direction, studio recording session, full mix, and commercial master.",
     linkId: "beat-rec-mix-master",
@@ -409,7 +397,7 @@ export const faqsData: FaqItem[] = [
   {
     question: "WHAT SERVICES AND PACKAGES DO YOU OFFER?",
     answer:
-      "We offer 3 core packages: 1. Recording Only (500 EGP / HOUR, min 2 hrs), 2. Rec + Mix + Master (2,000 EGP instead of 4,000 EGP), and 3. Beat + Rec + Mix + Master (3,000 EGP instead of 6,000 EGP). For custom packages, album projects, or online bookings, chat with us on WhatsApp.",
+    "We offer 3 core packages: 1. Recording Only (500 EGP / HOUR, min 2 hrs), 2. Rec + Mix + Master (4,000 EGP), and 3. Beat + Rec + Mix + Master (6,000 EGP). For custom packages, album projects, or online bookings, chat with us on WhatsApp.",
   },
   {
     question: "WHAT IS INCLUDED IN RECORDING ONLY?",
@@ -419,12 +407,12 @@ export const faqsData: FaqItem[] = [
   {
     question: "WHAT IS REC + MIX + MASTER?",
     answer:
-      "Rec + Mix + Master is for artists who already have their beat. For 2,000 EGP (was 4,000 EGP), we handle vocal coaching in the booth, recording, pitch editing, hybrid mixing with your beat, commercial mastering, and 1 free mix revision.",
+    "Rec + Mix + Master is for artists who already have their beat. For 4,000 EGP, we handle vocal coaching in the booth, recording, pitch editing, hybrid mixing with your beat, commercial mastering, and 1 free mix revision.",
   },
   {
     question: "WHAT IS BEAT + REC + MIX + MASTER?",
     answer:
-      "It is our complete all-in-one record package for 3,000 EGP (was 6,000 EGP). We build an original custom beat for you, coach and track your vocals in our studio, edit and mix the full multi-tracks, and deliver a release-ready commercial master.",
+    "It is our complete all-in-one record package for 6,000 EGP. We build an original custom beat for you, coach and track your vocals in our studio, edit and mix the full multi-tracks, and deliver a release-ready commercial master.",
   },
   {
     question: "CAN I BOOK A CUSTOM PACKAGE OR ONLINE BOOKING?",

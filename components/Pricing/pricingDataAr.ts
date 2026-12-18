@@ -114,22 +114,16 @@ export const servicesDataAr: ServiceItem[] = [
     whatItOffers: "تسجيل + ميكس + ماستر",
     shortDescription:
       "هات بيتك وتعالى. توجيه فوكال جوه الكابينة، تسجيل، تيون، هايبرد ميكس، وفاينال ماستر.",
-    price: "٢,٠٠٠ جنيه",
-    oldPrice: "٤,٠٠٠ جنيه",
-    priceNote: "وفر ٢,٠٠٠ جنيه (كان ٤,٠٠٠ جنيه)",
+    price: "٤,٠٠٠ جنيه",
     badge: "الباقة الأكثر طلباً للتراكات السنجل",
     pricingByCurrency: {
       EGP: {
-        price: "٢,٠٠٠ جنيه",
-        equivalent: "~٤٠ دولار",
-        oldPrice: "٤,٠٠٠ جنيه",
-        priceNote: "وفر ٢,٠٠٠ جنيه (كان ٤,٠٠٠ جنيه)",
+        price: "٤,٠٠٠ جنيه",
+        equivalent: "~٨٠ دولار",
       },
       USD: {
-        price: "40 USD",
-        equivalent: "~٢,٠٠٠ جنيه",
-        oldPrice: "80 USD",
-        priceNote: "وفر 40 USD (كان 80 USD)",
+        price: "80 USD",
+        equivalent: "~٤,٠٠٠ جنيه",
       },
     },
     includes: [
@@ -151,9 +145,9 @@ export const servicesDataAr: ServiceItem[] = [
       "بيشمل توجيه كامل للأداء جوه الكابينة عشان نطلع أفضل طاقة ممكنة في صوتك.",
     ],
     whatsappMessage:
-      "أهلاً GR8NIK Studios، عايز أحجز باقة تسجيل + ميكس + ماستر (٢,٠٠٠ جنيه / ٤٠ دولار بدل ٤,٠٠٠ جنيه)، ومعايا البيت والكلمات جاهزة.",
+      "أهلاً GR8NIK Studios، عايز أحجز باقة تسجيل + ميكس + ماستر (٤,٠٠٠ جنيه / ٨٠ دولار)، ومعايا البيت والكلمات جاهزة.",
     whatsappMessageUsd:
-      "Hey GR8NIK Studios, I want to book the Rec + Mix + Master package ($40 USD instead of $80 USD). I have my beat and lyrics ready.",
+      "Hey GR8NIK Studios, I want to book the Rec + Mix + Master package ($80 USD). I have my beat and lyrics ready.",
     ctaText: "احجز تسجيل + ميكس + ماستر",
   },
   {
@@ -165,23 +159,17 @@ export const servicesDataAr: ServiceItem[] = [
     whatItOffers: "بيت + تسجيل + ميكس + ماستر",
     shortDescription:
       "بيت مخصص معمول من الصفر لصوتك، توجيه فوكال، تسجيل، ميكس كامل، وماستر تجاري.",
-    price: "٣,٠٠٠ جنيه",
-    oldPrice: "٦,٠٠٠ جنيه",
-    priceNote: "وفر ٣,٠٠٠ جنيه (خصم ٥٠٪)",
+    price: "٦,٠٠٠ جنيه",
     badge: "★ باقة الإنتاج الشاملة ★",
     isFeatured: true,
     pricingByCurrency: {
       EGP: {
-        price: "٣,٠٠٠ جنيه",
-        equivalent: "~٦٠ دولار",
-        oldPrice: "٦,٠٠٠ جنيه",
-        priceNote: "وفر ٣,٠٠٠ جنيه (خصم ٥٠٪)",
+        price: "٦,٠٠٠ جنيه",
+        equivalent: "~١٢٠ دولار",
       },
       USD: {
-        price: "60 USD",
-        equivalent: "~٣,٠٠٠ جنيه",
-        oldPrice: "120 USD",
-        priceNote: "وفر 60 USD (كان 120 USD — خصم ٥٠٪)",
+        price: "120 USD",
+        equivalent: "~٦,٠٠٠ جنيه",
       },
     },
     includes: [
@@ -202,12 +190,12 @@ export const servicesDataAr: ServiceItem[] = [
       "إنتاج البيت ← التسجيل ← الميكس ← الماستر ← التراك النهائي.",
     notes: [
       "بدل ما تدفع للبروديوسر لوحده ولساعات الاستوديو لوحدها والميكس لوحده، كل حاجة بتتعمل في بروجكت واحد متكامل.",
-      "أقوى وأشمل باقة لتراك سنجل بنص التكلفة العادية لو اتحسبت فردية.",
+      "أقوى وأشمل باقة لتراك سنجل متكامل من البيت المخصص لحد الماستر النهائي.",
     ],
     whatsappMessage:
-      "أهلاً GR8NIK Studios، عايز أحجز باقة البيت والتسجيل والميكس والماستر الكاملة (٣,٠٠٠ جنيه / ٦٠ دولار بدل ٦,٠٠٠ جنيه)، وجاهز نبني التراك سوا من الصفر.",
+      "أهلاً GR8NIK Studios، عايز أحجز باقة البيت والتسجيل والميكس والماستر الكاملة (٦,٠٠٠ جنيه / ١٢٠ دولار)، وجاهز نبني التراك سوا من الصفر.",
     whatsappMessageUsd:
-      "Hey GR8NIK Studios, I want to book the complete Beat + Rec + Mix + Master package ($60 USD instead of $120 USD). I'm ready to build my record from scratch.",
+      "Hey GR8NIK Studios, I want to book the complete Beat + Rec + Mix + Master package ($120 USD). I'm ready to build my record from scratch.",
     ctaText: "احجز باقة الإنتاج الكاملة",
   },
 ];
@@ -239,8 +227,8 @@ export const comparisonTableAr: ComparisonRow[] = [
   },
   {
     service: "تسجيل + ميكس + ماستر",
-    price: "٢,٠٠٠ جنيه (كان ٤,٠٠٠)",
-    priceUsd: "40 USD (was 80) [~2,000 EGP]",
+    price: "٤,٠٠٠ جنيه",
+    priceUsd: "80 USD (~4,000 EGP)",
     recording: "✓",
     vocalDirection: "✓",
     beat: "البيت بتاعك",
@@ -252,8 +240,8 @@ export const comparisonTableAr: ComparisonRow[] = [
   },
   {
     service: "بيت + تسجيل + ميكس + ماستر",
-    price: "٣,٠٠٠ جنيه (كان ٦,٠٠٠)",
-    priceUsd: "60 USD (was 120) [~3,000 EGP]",
+    price: "٦,٠٠٠ جنيه",
+    priceUsd: "120 USD (~6,000 EGP)",
     recording: "✓",
     vocalDirection: "✓",
     beat: "بيت معمول مخصوص",
@@ -289,8 +277,8 @@ export const decisionCardsAr: DecisionCard[] = [
   {
     situation: "معايا البيت وجاهز أسجل وأفنش التراك.",
     recommendation: "تسجيل + ميكس + ماستر",
-    price: "٢,٠٠٠ جنيه (كان ٤,٠٠٠)",
-    priceUsd: "40 USD (was 80) [~2,000 EGP]",
+    price: "٤,٠٠٠ جنيه",
+    priceUsd: "80 USD (~4,000 EGP)",
     detail:
       "هات البيت بتاعك وتعالى. إحنا هنتولى توجيه الفوكال والتسجيل جوه الكابينة والتعديل والميكس والماستر ومعاك تعديل مجاني.",
     linkId: "rec-mix-master",
@@ -299,8 +287,8 @@ export const decisionCardsAr: DecisionCard[] = [
   {
     situation: "عايز تراك كامل يتعمل ليا من الصفر.",
     recommendation: "بيت + تسجيل + ميكس + ماستر",
-    price: "٣,٠٠٠ جنيه (كان ٦,٠٠٠)",
-    priceUsd: "60 USD (was 120) [~3,000 EGP]",
+    price: "٦,٠٠٠ جنيه",
+    priceUsd: "120 USD (~6,000 EGP)",
     detail:
       "إنتاج شامل متكامل: نعملك بيت مخصص، توجيه فوكال، سيشن تسجيل في الاستوديو، ميكس كامل وماستر تجاري.",
     linkId: "beat-rec-mix-master",
@@ -399,7 +387,7 @@ export const faqsDataAr: FaqItem[] = [
   {
     question: "إيه الخدمات والباقات اللي بتقدموها في الاستوديو؟",
     answer:
-      "بنقدم ٣ باقات أساسية: ١. تسجيل بس (٥٠٠ جنيه / ساعة، أقل حجز ساعتين)، ٢. تسجيل + ميكس + ماستر (٢,٠٠٠ جنيه بدل ٤,٠٠٠ جنيه)، و ٣. بيت + تسجيل + ميكس + ماستر (٣,٠٠٠ جنيه بدل ٦,٠٠٠ جنيه). ولو عندك بروجكت ألبوم أو باقة مخصصة أو حجز أونلاين، كلمنا ع الواتساب.",
+      "بنقدم ٣ باقات أساسية: ١. تسجيل بس (٥٠٠ جنيه / ساعة، أقل حجز ساعتين)، ٢. تسجيل + ميكس + ماستر (٤,٠٠٠ جنيه)، و ٣. بيت + تسجيل + ميكس + ماستر (٦,٠٠٠ جنيه). ولو عندك بروجكت ألبوم أو باقة مخصصة أو حجز أونلاين، كلمنا ع الواتساب.",
   },
   {
     question: "باقة التسجيل بس بتشمل إيه بالظبط؟",
@@ -409,12 +397,12 @@ export const faqsDataAr: FaqItem[] = [
   {
     question: "يعني إيه تسجيل + ميكس + ماستر؟",
     answer:
-      "دي باقة معمولة للفنانين اللي معاهم البيت بتاعهم. بـ ٢,٠٠٠ جنيه (كانت ٤,٠٠٠ جنيه)، بنوجهك جوه الكابينة، نسجل التراك، نعدل ونظبط الفوكال، نعمل ميكس هايبرد مع البيت، ماستر تجاري للبلاتفورمز، وتعديل مجاني واحد.",
+      "دي باقة معمولة للفنانين اللي معاهم البيت بتاعهم. بـ ٤,٠٠٠ جنيه، بنوجهك جوه الكابينة، نسجل التراك، نعدل ونظبط الفوكال، نعمل ميكس هايبرد مع البيت، ماستر تجاري للبلاتفورمز، وتعديل مجاني واحد.",
   },
   {
     question: "يعني إيه بيت + تسجيل + ميكس + ماستر؟",
     answer:
-      "دي باقة الإنتاج الشاملة من الصفر بـ ٣,٠٠٠ جنيه (كانت ٦,٠٠٠ جنيه). بنعملك بيت مخصص يناسب فكرتك وصوتك، نوجهك ونسجلك في الاستوديو، نعدل ونمكس التراك بالكامل، ونسلمك ماستر جاهز للنزول فوراً.",
+      "دي باقة الإنتاج الشاملة من الصفر بـ ٦,٠٠٠ جنيه. بنعملك بيت مخصص يناسب فكرتك وصوتك، نوجهك ونسجلك في الاستوديو، نعدل ونمكس التراك بالكامل، ونسلمك ماستر جاهز للنزول فوراً.",
   },
   {
     question: "ينفع أحجز بروجكت مخصص أو أحجز أونلاين؟",
